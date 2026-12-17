@@ -14,7 +14,9 @@ TailEarnhardtVT|Staff
 ItsAlexia89|Staff
 _NEFASTO_|Staff
 HyperControl|Staff
+# In prova
 Kuma_pp|Staff
+Feldarin|Staff
 #
 # Elenco dei cameraman (Cameraman)
 # Accesso ai backstage, alla regia ed alle funzioni della regia
